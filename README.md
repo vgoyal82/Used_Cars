@@ -2,7 +2,7 @@
 - **Developed By:** `Vandana Goyal`
 - **Date:** `Dec 06,2026`
 
-For this project we got about 427,000 used car listings from Craigslist to figure out what drives the asking price, and then built a model that estimates a fair listing price. The assignment is worked on keeping differnt back grounds of users in mind that includes user-car dealers, buyer and maket analysts.
+For this project we got about 427,000 used car listings from Craigslist to figure out what drives the asking price, and then built a model that estimates a fair listing price. The assignment is worked on keeping differnt back grounds of users as user-car dealers.
 
 - **Notebook:** `pused_car_price_analysis.ipynb`
 - **Data:** `vehicles.csv` from the [Craigslist Cars & Trucks dataset on Kaggle](https://www.kaggle.com/datasets/austinreese/craigslist-carstrucks-data/data)
@@ -46,17 +46,17 @@ Three models are worked:
 | Ridge (alpha = 0.2) | 0.788 | 4108.531| 6627.828 |
 | Lasso (alpha = 1.0) | 0.698 | 5199.034 | 7867.787 |
 
-Ridge came out on top. Grid search picked alpha = 0.2, and 5-fold cross-validation gave a mean R² of about [fill in] with a standard deviation of [fill in], so the score is stable across different slices of the data. In plain terms, the model explains roughly [fill in]% of the variation in asking prices, and a typical prediction is off by about $[fill in].
+
 
 Lasso did worse than Ridge, which tells me most of the features carry at least a little useful information, so shrinking them all toward zero works better than throwing some away.
 
 ## Conclusion
 
-This analysis shows that machine learning can give used-car dealers a consistent, data-driven starting point for pricing. Ridge Regression performed best of the three models I tested, so its estimates are the ones we would use. Dealers and buyers can both lean on them alongside their own market knowledge and negotiation, to make better pricing and inventory decisions.
+This analysis shows that machine learning can give used-car dealers a consistent, data-driven starting point for pricing. Ridge Regression performed best of the three models I tested, so its estimates are the ones we would use. Dealers can both lean on them alongside their own market knowledge and negotiation, to make better pricing and inventory decisions.
 
 The model has limits. It predicts what sellers are asking, not what cars actually sell for. The dataset is also a single snapshot of listings, with no transaction dates and no way to follow an individual vehicle over time. Because of that, we couldn't forecast prices over time or measure how a car depreciates. Adding actual sale prices, transaction dates, and vehicle history would make both of those possible, and would likely improve the price estimates too.
 
 ## Citation 
 1. Used (https://scikit-learn.org/stable/api/index.html) url to take reference of APIs.
 2. Read nore about the dataset from url https://www.kaggle.com/datasets/austinreese/craigslist-carstrucks-data/data 
-3. Used LLM models to rephrase the text, correct the grammer in write-ups and syntax error corrections. 
+3. Used LLM models to rephrase the text, correct grammar in write-ups, and correct syntax errors in code.
