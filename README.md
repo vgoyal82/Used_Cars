@@ -56,3 +56,7 @@ This analysis shows that machine learning can give used-car dealers a consistent
 
 The model has limits. It predicts what sellers are asking, not what cars actually sell for. The dataset is also a single snapshot of listings, with no transaction dates and no way to follow an individual vehicle over time. Because of that, we couldn't forecast prices over time or measure how a car depreciates. Adding actual sale prices, transaction dates, and vehicle history would make both of those possible, and would likely improve the price estimates too.
 
+## Citation 
+1. Used (https://scikit-learn.org/stable/api/index.html) url to take reference of APIs.
+2. Read nore about the dataset from url https://www.kaggle.com/datasets/austinreese/craigslist-carstrucks-data/data 
+3. Used LLM models to rephrase the text, correct the grammers in write-ups and syntax code corrections. 
