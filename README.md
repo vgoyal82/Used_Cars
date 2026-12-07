@@ -46,7 +46,7 @@ Three models are worked:
 | Ridge (alpha = 0.2) | 0.788 | 4108.531| 6627.828 |
 | Lasso (alpha = 1.0) | 0.698 | 5199.034 | 7867.787 |
 
-Ridge came out on top. Grid search picked alpha = 0.2, and 5-fold cross-validation gave a mean R² of about [fill in] with a standard deviation of [fill in], so the score is stable across different slices of the data. In plain terms, the model explains roughly [fill in]% of the variation in asking prices, and a typical prediction is off by about $[fill in].
+
 
 Lasso did worse than Ridge, which tells me most of the features carry at least a little useful information, so shrinking them all toward zero works better than throwing some away.
 
