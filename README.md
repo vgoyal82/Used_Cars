@@ -59,4 +59,4 @@ The model has limits. It predicts what sellers are asking, not what cars actuall
 ## Citation 
 1. Used (https://scikit-learn.org/stable/api/index.html) url to take reference of APIs.
 2. Read nore about the dataset from url https://www.kaggle.com/datasets/austinreese/craigslist-carstrucks-data/data 
-3. Used LLM models to rephrase the text, correct the grammers in write-ups and syntax code corrections. 
+3. Used LLM models to rephrase the text, correct the grammer in write-ups and syntax code corrections. 
