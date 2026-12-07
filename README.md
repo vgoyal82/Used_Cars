@@ -2,7 +2,7 @@
 - **Developed By:** `Vandana Goyal`
 - **Date:** `Dec 06,2026`
 
-For this project we got about 427,000 used car listings from Craigslist to figure out what drives the asking price, and then built a model that estimates a fair listing price. The assignment is worked on keeping differnt back grounds of users in mind that includes user-car dealers, buyer and maket analysts.
+For this project we got about 427,000 used car listings from Craigslist to figure out what drives the asking price, and then built a model that estimates a fair listing price. The assignment is worked on keeping differnt back grounds of users as user-car dealers.
 
 - **Notebook:** `pused_car_price_analysis.ipynb`
 - **Data:** `vehicles.csv` from the [Craigslist Cars & Trucks dataset on Kaggle](https://www.kaggle.com/datasets/austinreese/craigslist-carstrucks-data/data)
@@ -52,7 +52,7 @@ Lasso did worse than Ridge, which tells me most of the features carry at least a
 
 ## Conclusion
 
-This analysis shows that machine learning can give used-car dealers a consistent, data-driven starting point for pricing. Ridge Regression performed best of the three models I tested, so its estimates are the ones we would use. Dealers and buyers can both lean on them alongside their own market knowledge and negotiation, to make better pricing and inventory decisions.
+This analysis shows that machine learning can give used-car dealers a consistent, data-driven starting point for pricing. Ridge Regression performed best of the three models I tested, so its estimates are the ones we would use. Dealers can both lean on them alongside their own market knowledge and negotiation, to make better pricing and inventory decisions.
 
 The model has limits. It predicts what sellers are asking, not what cars actually sell for. The dataset is also a single snapshot of listings, with no transaction dates and no way to follow an individual vehicle over time. Because of that, we couldn't forecast prices over time or measure how a car depreciates. Adding actual sale prices, transaction dates, and vehicle history would make both of those possible, and would likely improve the price estimates too.
 
